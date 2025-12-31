@@ -1,0 +1,320 @@
+{   "version"     : 2.0,
+    "size"        : [11,9],
+    "start"       : [4,0],
+    "lanes" : [
+        [   
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-left.png",
+                "column"    : 0
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-right.png",
+                "column"    : 1
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily3.png",
+                "column"    : 4
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 6
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-left.png",
+                "column"    : 9
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-right.png",
+                "column"    : 10
+            }
+        ],
+        [
+            {
+                "type"      : "hedge",
+                "image"     : "hedge.png",
+                "column"    : 1.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 2.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 3.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 4.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 5.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 6.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 7.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily1.png",
+                "column"    : 8.5
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge.png",
+                "column"    : 9.5
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "lily3.png",
+                "column"    : 4
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge.png",
+                "column"    : 6
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily3.png",
+                "column"    : 8
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 1.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 2.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 3.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 4.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily1.png",
+                "column"    : 5.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 6.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 7.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 8.5
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "lily1.png",
+                "column"    : 2
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 3
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 4
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 6
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 7
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily1.png",
+                "column"    : 8
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "log.png",
+                "column"    : 2
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-left.png",
+                "column"    : 4
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-middle.png",
+                "column"    : 5
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-right.png",
+                "column"    : 6
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily1.png",
+                "column"    : 8
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "lily3.png",
+                "column"    : 0.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 1.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 2.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 3.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 4.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 5.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-left.png",
+                "column"    : 6.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-middle.png",
+                "column"    : 7.5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log-right.png",
+                "column"    : 8.5
+            }
+        ],
+        [
+            {
+                "type"      : "pad",
+                "image"     : "lily3.png",
+                "column"    : 2
+            },
+            {
+                "type"      : "pad",
+                "image"     : "log.png",
+                "column"    : 5
+            },
+            {
+                "type"      : "pad",
+                "image"     : "lily2.png",
+                "column"    : 8
+            }
+        ],
+        [
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-left-back.png",
+                "column"    : 0.7
+            },
+            {
+                "type"      : "exit",
+                "image"     : "exit1.png",
+                "column"    : 1.7
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-right-back.png",
+                "column"    : 2.7
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-left-back.png",
+                "column"    : 4
+            },
+            {
+                "type"      : "exit",
+                "image"     : "exit1.png",
+                "column"    : 5
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-back.png",
+                "column"    : 6
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-back.png",
+                "column"    : 7
+            },
+            {
+                "type"      : "exit",
+                "image"     : "exit1.png",
+                "column"    : 8
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-back.png",
+                "column"    : 9
+            },
+            {
+                "type"      : "hedge",
+                "image"     : "hedge-back.png",
+                "column"    : 10
+            }
+        ]
+    ],
+    "currents" : [0,0,0,0,0,0,0,0,0]
+}
